@@ -1,7 +1,11 @@
+---
+name: handoff-read
+description: Validate a Universal Handoff Markdown snapshot, compare it to the live coding workspace, and summarize where to resume.
+---
 
 # Read a Universal Handoff
 
-Read [UHS v1](UHS-v1.md) before evaluating candidate snapshots.
+Read [UHS v1](references/UHS-v1.md) before evaluating candidate snapshots.
 
 1. Use the explicitly supplied path, or discover matching handoffs in the
    current project's `.handoff/` directory. Do not crawl unrelated folders.

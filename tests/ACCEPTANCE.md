@@ -1,11 +1,10 @@
 # Manual acceptance checks
 
-Use a disposable repository in a folder both CLIs can access. Install the same
-skill folder in both. Do not use a real project or credentials.
+Use a disposable repository in a folder both CLIs can access. Install both skill folders in each CLI. Do not use a real project or credentials.
 
-1. Commit a dummy text file at A. In Codex, invoke `$universal-handoff create`.
+1. Commit a dummy text file at A. In Codex, invoke `$handoff-create`.
    Do not give a model name unless asked; reply “unknown.” Expect one valid
-   dated file and correct provenance. Run `/universal-handoff read` in Claude
+   dated file and correct provenance. Run `/handoff-read` in Claude
    Code and verify it reconstructs the goal without changing any files.
 2. Reverse the roles: Claude Code creates and Codex reads. Verify the same file
    schema and a different path; no previous handoff was replaced.

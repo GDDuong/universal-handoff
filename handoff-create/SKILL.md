@@ -1,7 +1,11 @@
+---
+name: handoff-create
+description: Create a dated Universal Handoff Markdown snapshot to transfer an active coding task to another session or agent.
+---
 
 # Create a Universal Handoff
 
-Read [UHS v1](UHS-v1.md) and [the template](HANDOFF_TEMPLATE.md).
+Read [UHS v1](references/UHS-v1.md) and [the template](references/HANDOFF_TEMPLATE.md).
 Write a handoff only when the user requests one. Do not modify source, agent
 settings, ignore rules, Git history, or any previous handoff.
 
