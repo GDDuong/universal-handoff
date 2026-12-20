@@ -1,6 +1,6 @@
 # Universal Handoff
 
-Transfer a coding task from Codex CLI to Claude Code, or back again, without carrying over the entire chat. Universal Handoff is **one Markdown skill with two commands**, `create` and `read`. There’s no Python, installer, OmniRoute dependency, or background service.
+Pick up a coding task in another session or with another coding assistant without sharing the entire chat. Universal Handoff is **one Markdown skill with two commands**: `create` saves a snapshot, and `read` validates it and shows where to pick up. No Python, installer, or background service required.
 
 ## Quick start
 
