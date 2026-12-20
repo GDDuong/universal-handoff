@@ -1,0 +1,2 @@
+# Local handoffs may contain private project context.
+.handoff/
